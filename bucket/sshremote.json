@@ -1,0 +1,36 @@
+{
+    "version": "0.27.0",
+    "description": "One workspace for all your servers and projects: split terminals, Markdown, screens and files over the SSH you already have",
+    "homepage": "https://sshremote.dev",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sshremote-dev/sshremote/releases/download/v0.27.0/sshremote-windows-x86_64.exe#/sshremote.exe",
+            "hash": "40babc4b76c98d0a26bddc01e50f120f5448ddeaba4b08a018b9f67b056b0d2f"
+        },
+        "arm64": {
+            "url": "https://github.com/sshremote-dev/sshremote/releases/download/v0.27.0/sshremote-windows-aarch64.exe#/sshremote.exe",
+            "hash": "ed17f19ed32ac56680a59e3cdc0d48125dae6aff204989417a093fbe587f9a65"
+        }
+    },
+    "bin": "sshremote.exe",
+    "shortcuts": [
+        [
+            "sshremote.exe",
+            "SSH Remote"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/sshremote-dev/sshremote"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/sshremote-dev/sshremote/releases/download/v$version/sshremote-windows-x86_64.exe#/sshremote.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/sshremote-dev/sshremote/releases/download/v$version/sshremote-windows-aarch64.exe#/sshremote.exe"
+            }
+        }
+    }
+}
