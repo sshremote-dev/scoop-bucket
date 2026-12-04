@@ -1,20 +1,20 @@
 {
-    "version": "0.33.28",
+    "version": "0.33.29",
     "description": "One workspace for all your servers and projects: split terminals, Markdown, screens and files over the SSH you already have",
     "homepage": "https://sshremote.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sshremote-dev/sshremote/releases/download/v0.33.28/sshremote-windows-x86_64.exe#/sshremote.exe",
-            "hash": "dd48e77a1642bcdc091d677311462ebdb3c9c1e1e540ded237d537113e56e9ea"
+            "url": "https://github.com/sshremote-dev/sshremote/releases/download/v0.33.29/sshremote-windows-x86_64.exe#/sshremote.exe",
+            "hash": "ead0a91c083ad6b304f334093a720e8ce79e7633afae82298e4a47af791f42d5"
         },
         "arm64": {
-            "url": "https://github.com/sshremote-dev/sshremote/releases/download/v0.33.28/sshremote-windows-aarch64.exe#/sshremote.exe",
-            "hash": "f97c25253c8e1825b96d4308f6903428bbf94ff158f03b7a2ebf1f9c23e5fbb3"
+            "url": "https://github.com/sshremote-dev/sshremote/releases/download/v0.33.29/sshremote-windows-aarch64.exe#/sshremote.exe",
+            "hash": "efab6b9b10c0ce9cedc52e28627e772d3af1dc5510f473ea8bde8efb28c3666b"
         },
         "32bit": {
-            "url": "https://github.com/sshremote-dev/sshremote/releases/download/v0.33.28/sshremote-windows-x86.exe#/sshremote.exe",
-            "hash": "3e7e3351d23ca0e68042fbcbcb775da6ff327af613d9d44a0b2b5989db297268"
+            "url": "https://github.com/sshremote-dev/sshremote/releases/download/v0.33.29/sshremote-windows-x86.exe#/sshremote.exe",
+            "hash": "99656fb75613e9655d2702cd930d3a6f128220af15d32dd2bb9b10ddf5e7bab5"
         }
     },
     "bin": "sshremote.exe",
